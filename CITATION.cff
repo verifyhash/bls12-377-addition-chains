@@ -9,6 +9,7 @@ version: "1.0.0"
 date-released: "2026-12-10"
 license: MIT
 repository-code: "https://github.com/verifyhash/bls12-377-addition-chains"
+doi: "10.5281/zenodo.25050178"
 url: "https://verifyhash.com/research/bls12-377-addition-chains/"
 abstract: "Seven constant-time addition chains for BLS12-377 (Fp and Fr square root, cube root, inversion); the five exponents that Consensys/gnark-crypto computes with fixed chains are 6 to 15 operations shorter here; with a zero-dependency Python verifier."
 keywords:

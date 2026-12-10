@@ -1,0 +1,40 @@
+{
+  "title": "BLS12-377: constant-time addition chains for base- and scalar-field square root, cube root and inversion",
+  "upload_type": "software",
+  "description": "<p>Constant-time addition chains for seven fixed exponentiations of BLS12-377: base field Fp (377-bit, p = 0x01ae3a4617c510eac63b05c06ca1493b1a22d9f300f5138f1ef3622fba094800170b5d44300000008508c00000000001) and scalar field Fr (253-bit, r = 0x12ab655e9a2ca55660b44d1e5c37b00159aa76fed00000010a11800000000001).</p><p>Against the chains shipped in Consensys/gnark-crypto (generated with mmcloughlin/addchain v0.4.0; commit e2877ae): Fp square root (t-1)/2 377 = 328 S + 49 M (gnark-crypto 386 = 325 S + 61 M); Fp cube root (p+2)/9 428 = 372 S + 56 M (443 = 368 S + 75 M); Fp cube-root helper (p-7)/9 428 = 370 S + 58 M (443 = 368 S + 75 M); Fr square root (t-1)/2 234 = 203 S + 31 M (242 = 199 S + 43 M); Fr cube root (r+2)/9 285 = 248 S + 37 M (291 = 245 S + 46 M). Each is 6 to 15 operations shorter and cheaper at every S/M &lt; 3. Also Fp inversion p-2 432 = 375 S + 57 M and Fr inversion r-2 290 = 251 S + 39 M (binary: 554 and 384). None of these lengths is proved optimal.</p><p>Contents: each chain in addchain-style notation (.acc), as an explicit step index list (*_steps.txt), and a zero-dependency Python verifier (verify.py) that rebuilds every chain from 1, checks operation counts, final exponents and peak live registers, and runs 100 modular checks per chain.</p>",
+  "creators": [
+    {
+      "name": "VerifyHash"
+    }
+  ],
+  "license": "MIT",
+  "keywords": [
+    "addition chain",
+    "BLS12-377",
+    "square root",
+    "cube root",
+    "Fermat inversion",
+    "constant-time",
+    "pairing-friendly curves",
+    "zk-SNARK",
+    "elliptic curve cryptography"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://verifyhash.com/research/bls12-377-addition-chains/",
+      "relation": "isDocumentedBy",
+      "scheme": "url"
+    },
+    {
+      "identifier": "https://github.com/Consensys/gnark-crypto/tree/e2877ae1b6d32242e73372af127e5cd96d62cc46",
+      "relation": "references",
+      "scheme": "url"
+    },
+    {
+      "identifier": "https://github.com/mmcloughlin/addchain",
+      "relation": "references",
+      "scheme": "url"
+    }
+  ],
+  "version": "1.0.0"
+}

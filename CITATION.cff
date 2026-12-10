@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+message: "If you use these addition chains, please cite them as below."
+title: "BLS12-377: constant-time addition chains for base- and scalar-field square root, cube root and inversion"
+type: software
+authors:
+  - name: "VerifyHash"
+    website: "https://verifyhash.com"
+version: "1.0.0"
+date-released: "2026-12-10"
+license: MIT
+repository-code: "https://github.com/verifyhash/bls12-377-addition-chains"
+url: "https://verifyhash.com/research/bls12-377-addition-chains/"
+abstract: "Seven constant-time addition chains for BLS12-377 (Fp and Fr square root, cube root, inversion); the five exponents that Consensys/gnark-crypto computes with fixed chains are 6 to 15 operations shorter here; with a zero-dependency Python verifier."
+keywords:
+  - addition chain
+  - BLS12-377
+  - square root
+  - cube root
+  - Fermat inversion
+  - constant-time
+  - pairing-friendly curves
+  - zk-SNARK
+  - elliptic curve cryptography

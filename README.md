@@ -23,6 +23,10 @@ Verified, constant-time addition chains for **BLS12-377** (used in **Aleo**, **A
 
 Neither these chains nor the baselines are proved optimal.
 
+### Shorter chains since published
+
+On 10 December 2026, [additionchains.com](https://additionchains.com/LargeChains.html) (Neill Clift, with his Crouton search program) listed shorter chains for all seven exponents, built from the BLS12-377 curve parameter: Fp sqrt `359`, Fp cbrt and cbrt_helper `412`, Fp inv `417`, Fr sqrt `224`, Fr cbrt `278`, Fr inv `284`. We checked all seven against the exponents derived from the curve parameter, and they pass. The chains in this repository are listed there as the earlier VerifyHash entries.
+
 ## Field Parameters
 
 ```text
